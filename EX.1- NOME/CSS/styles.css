@@ -1,0 +1,90 @@
+/* Mude de .buttomX para .buttonX */
+.buttonX {
+    color: #505050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #deb887;
+    border-radius: 40px;
+    cursor: text;
+    width: 400px;
+}
+
+/* No seu arquivo styles.css */
+.nome-da-pessoa {
+    display: flex;
+    flex-direction: column; /* Coloca um em cima do outro */
+    align-items: center;    /* Centraliza os dois no meio da página */
+    gap: 5px;              /* Define uma distância bem pequena entre eles */
+}
+
+.nome-da-pessoa label {
+    margin-bottom: 0;       /* Remove margens extras da label */
+    display: inline-block;
+    cursor: text;
+    background-color: #deb887;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 40px;
+    color: #505050;
+}
+button[type="button"] {
+    background-color: #deb887; /* Cor bege do fundo do seu título */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 0%;
+    margin-right: 0%;
+    display: block;
+    margin: 5px auto;
+}
+button[type="button"]:hover{
+    background-color: #deb887;
+    color: white;
+    transition: all 0.3s;
+}
+
+/* Estilo para o Botão Resultado */
+button[type="submit"] {
+    background-color: #deb887; /* Cor bege do fundo do seu título */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 0%;
+    margin-right: 0%;
+    display: block;
+    margin: 5px auto;
+}
+
+button[type="submit"]:hover {
+    background-color: #deb887;
+    color: white;
+    transition: all 0.3s;
+}
+#result {
+    display: flex;         /* Coloca o título e o nome na mesma linha */
+    justify-content: center;
+    align-items: center;    /* Alinha eles verticalmente */
+    gap: 15px;             /* Cria o espaço entre o título e o nome */
+    margin-top: 25px;
+}
+
+#result h4 {
+    background-color: #deb887; /* Cor bege */
+    padding: 10px 20px;
+    border-radius: 40px;      /* Bordas suavizadas */
+    color: #505050;
+}
+
+#result-display {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #505050;           /* Cor marrom para o nome digitado */
+    /* Garanta que não tenha background-color aqui para não criar o "quadradinho" */
+}

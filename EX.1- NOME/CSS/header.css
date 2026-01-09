@@ -1,0 +1,11 @@
+header {
+    width: 100%;
+    background-color: #deb887;
+    padding: 0px;
+}
+header h1 {
+    color: #575757;
+    font-size: 3em;
+    text-align: center;
+    cursor: text;
+}

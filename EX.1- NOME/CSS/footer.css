@@ -1,0 +1,12 @@
+footer {
+    width: 100%;
+    background-color: #deb887; /* Cor do seu projeto */
+    padding: 10px 0;           /* Aumente o padding para não cortar o texto */
+    text-align: center;
+    box-sizing: border-box;    /* Garante que o padding não aumente a largura além de 100% */
+}
+footer span {
+    color: #deb887;
+    font-size: 0.8em;
+    font-weight: 500;
+}

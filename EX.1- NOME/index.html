@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUAL SEU NOME?</title>
+        <!--FONT-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!--icons-->
+    <script src="https://kit.fontawesome.com/31b646a90b.js" crossorigin="anonymous"></script>
+        <!--LINKS-->
+    <link rel="stylesheet" href="./CSS/reset.css"> 
+    <link rel="stylesheet" href="./CSS/header.css">
+    <link rel="stylesheet" href="./CSS/body.css">
+    <link rel="stylesheet" href="./CSS/footer.css">
+    <link rel="stylesheet" href="./CSS/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Voce sabe o seu nome?</h1>
+    </header>
+    <main>
+        <form id="form">
+            <section class="buttonX">
+                <h2>descubra ele agora!</h2>
+                </section>
+            
+        <div class="nome-da-pessoa">
+            <label for="your-name">digite seu nome</label>
+                <div style="display: flex; align-items: center; gap: 10px;">
+                        <input
+                            type="text" 
+                            id="your-name" 
+                            placeholder="fulano,ciclano...">
+                    <button type="button" class="btn-copiar" id="btn-copiar">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+        </div>
+            <button type="submit" class="resultX">Resultado</button>
+        </form>
+            <div id="result">
+                    <h4>Seu Nome é:</h4> 
+                <H3 id="result-display"></H3>
+            </div>
+    </main>
+    <footer>
+            &copy; Voce sabe o seu nome? , 2026 Todos Direitos Reservados.
+    </footer>
+        <script src="script.js"></script>
+</body>
+</html>
